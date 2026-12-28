@@ -20,6 +20,7 @@ npx skills add https://github.com/zenvor/skills
 
 | Name | Description |
 |------|-------------|
+| [claude-forced-proxy-egress](skills/claude-forced-proxy-egress/) | Routes Claude Desktop and Claude Code through a fixed exit IP with 3X-UI/Xray, plus optional LuLu fail-closed rules on macOS, for users in Anthropic-supported regions; Windows guidance is untested |
 | [create-openpeon-sound-pack](skills/create-openpeon-sound-pack/) | Creates and publishes CESP v1.0 compatible sound packs for peon-ping |
 | [hysteria2-udp-salamander](skills/hysteria2-udp-salamander/) | Deploys and verifies direct Hysteria2 UDP nodes with Salamander in 3X-UI/Xray, using dedicated clients and TLS-verified Mihomo tests |
 | [macos-v2rayn-troubleshooting](skills/macos-v2rayn-troubleshooting/) | Diagnoses macOS v2rayN TUN errors, stale Fake-IP mappings, background services, and IMAP TLS connections |

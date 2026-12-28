@@ -1,0 +1,30 @@
+[
+  {
+    "type": "field",
+    "ruleTag": "claude-udp-block",
+    "inboundTag": ["<INBOUND_TAG>"],
+    "network": "udp",
+    "domain": [
+      "domain:anthropic.com", "domain:claude.ai", "domain:claude.com", "domain:claude.app",
+      "domain:claudeusercontent.com", "domain:claudemcpcontent.com", "domain:clau.de",
+      "domain:claudemcpclient.com", "full:servd-anthropic-website.b-cdn.net",
+      "full:anthropic.com.cdn.cloudflare.net", "full:anthropic.auth0.com", "full:anthropic-com.ghost.io",
+      "domain:scamalytics.com", "domain:ipinfo.io", "domain:ipqualityscore.com", "domain:abuseipdb.com"
+    ],
+    "outboundTag": "blocked"
+  },
+  {
+    "type": "field",
+    "ruleTag": "claude-tcp-exit",
+    "inboundTag": ["<INBOUND_TAG>"],
+    "network": "tcp",
+    "domain": [
+      "domain:anthropic.com", "domain:claude.ai", "domain:claude.com", "domain:claude.app",
+      "domain:claudeusercontent.com", "domain:claudemcpcontent.com", "domain:clau.de",
+      "domain:claudemcpclient.com", "full:servd-anthropic-website.b-cdn.net",
+      "full:anthropic.com.cdn.cloudflare.net", "full:anthropic.auth0.com", "full:anthropic-com.ghost.io",
+      "domain:scamalytics.com", "domain:ipinfo.io", "domain:ipqualityscore.com", "domain:abuseipdb.com"
+    ],
+    "outboundTag": "<EXIT_TAG>"
+  }
+]
